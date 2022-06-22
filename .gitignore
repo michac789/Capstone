@@ -1,6 +1,7 @@
-.vscode
 capstone/__pycache__
 livequiz/__pycache__
 livequiz/migrations/__pycache__
 sso/__pycache__
 sso/migrations/__pycache__
+config.bat
+node_modules
